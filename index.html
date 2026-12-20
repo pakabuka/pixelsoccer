@@ -66,7 +66,7 @@
 <script>
 'use strict';
 // PUBLISHING CONFIG: Add the verified App Store listing URL when available.
-const CONFIG = { appStoreURL: '', supportEmail: 'pakabuka.git@gmail.com' };
+const CONFIG = { appStoreURL: 'https://apps.apple.com/us/app/pixsoccer/id6843469180', supportEmail: 'pakabuka.git@gmail.com' };
 if (CONFIG.appStoreURL) { const a=document.getElementById('storeButton');a.href=CONFIG.appStoreURL;a.textContent='Download on the App Store ↗';document.getElementById('storeNote').textContent='Available through the App Store.'; }
 if (CONFIG.supportEmail) document.querySelectorAll('.contact').forEach(el=>{const a=document.createElement('a');a.href='mailto:'+CONFIG.supportEmail;a.textContent=CONFIG.supportEmail;el.replaceChildren(a)});
 const menu=document.getElementById('menu'),nav=document.getElementById('navlinks');menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open))});nav.addEventListener('click',e=>{if(e.target.closest('a')){nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}});document.addEventListener('keydown',e=>{if(e.key==='Escape'){nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}});
